@@ -1,0 +1,34 @@
+[33m88d4f28[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/m1/google-oauth[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mm1/google-oauth[m[33m)[m Fix delete account admin client import
+[33m875112e[m Merge main into m1/google-oauth
+[33m1d958c1[m Merge pull request #7 from sneha-mishra8610/m3/embedding-pipeline
+[33m8807d1b[m Fix embedding integration and account management flow
+[33m5db8f8c[m[33m ([m[1;31morigin/m3/embedding-pipeline[m[33m, [m[1;32mm3/embedding-pipeline[m[33m)[m user and thread embeddings
+[33mce187c4[m Added embedding triggers and delete account flow
+[33me72ce32[m Merged main embedding updates into auth branch
+[33mcd1ff3a[m Completed authentication and database-integrated onboarding workflow
+[33m06a8dd8[m Merge pull request #6 from sneha-mishra8610/m3/embedding-pipeline
+[33m72d005a[m user context embedding
+[33m42c28ce[m Merge pull request #5 from sneha-mishra8610/m3/embedding-pipeline
+[33mb85455f[m some more fixes
+[33m2ec85b9[m user context builder needed more fields
+[33mdca283a[m Merge pull request #4 from sneha-mishra8610/m3/embedding-pipeline
+[33mfcc9838[m new migrations
+[33m7e005fd[m made migrations for thread embeddings and api/embed for thread embedding completed with deno
+[33m4fb2642[m embedding pipeline added for thread sections
+[33mf2ce986[m Setup auth flow and onboarding routing
+[33m5d3c02e[m Merge pull request #3 from sneha-mishra8610/m3/supabase-migrations
+[33mef32b37[m[33m ([m[1;31morigin/m3/supabase-migrations[m[33m)[m changing thread section dimention according to gemini api requirements
+[33m7370994[m Merge pull request #2 from sneha-mishra8610/m3/supabase-migrations
+[33m2a2ed18[m added the missing commas
+[33m6962af2[m Merge pull request #1 from sneha-mishra8610/m3/supabase-migrations
+[33m6b3f1c3[m resolved timeline issues in role table
+[33m3ac0135[m 6. roles table+role_skillsets table added+ thread skillsets table altered
+[33m3e62040[m adding rls to the db schema
+[33m06c7a3a[m 4. adding functions and triggers to the db schema
+[33m6e044fa[m 3. adding indexes in db schema
+[33me220a6b[m 2. adding tables to db schema
+[33mc8b5d3c[m 1. adding extensions and enums to db schema
+[33mcde1f12[m Revert "1. extensions and enum added in db"
+[33mc1fca20[m 1. extensions and enum added in db
+[33mc459713[m[33m ([m[1;31morigin/member1-auth[m[33m)[m initial commit
+[33m347bf13[m Initial commit from Create Next App

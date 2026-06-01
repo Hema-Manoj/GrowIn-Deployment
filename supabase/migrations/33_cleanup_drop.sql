@@ -1,0 +1,64 @@
+begin;
+
+drop trigger if exists trg_protect_snapshot_embedding        on threads;
+drop trigger if exists trg_snapshot_written                  on threads;
+drop trigger if exists trg_thread_skillset_embed_changed     on thread_skillsets;
+drop trigger if exists trg_thread_published_embed            on threads;
+drop trigger if exists trg_section_embedding_changed         on thread_sections;
+drop trigger if exists trg_section_embedding_changed_update  on thread_sections;
+drop trigger if exists trg_section_embedding_changed_insert  on thread_sections;
+drop trigger if exists trg_answer_embedding_changed          on thread_questions;
+drop trigger if exists trg_section_deleted                   on thread_sections;
+drop trigger if exists trg_answer_deleted                    on thread_questions;
+drop trigger if exists trg_notify_new_follower               on follows;
+drop trigger if exists trg_notify_new_question               on thread_questions;
+drop trigger if exists trg_notify_question_answered          on thread_questions;
+drop trigger if exists trg_score_on_pioneer_answer           on thread_questions;
+
+drop function if exists fn_update_summary_embedding(uuid);
+drop function if exists fn_trg_section_embedding_changed();
+drop function if exists fn_trg_answer_embedding_changed();
+drop function if exists fn_trg_thread_published_embed();
+drop function if exists fn_trg_section_deleted();
+drop function if exists fn_trg_answer_deleted();
+drop function if exists fn_mark_summary_fresh(uuid);
+drop function if exists fn_mark_summary_fresh(uuid, text);
+drop function if exists fn_threads_pending_summary(int);
+drop function if exists fn_thread_summary_payload(uuid);
+drop function if exists fn_set_pioneer_snapshot_embedding(uuid, vector);
+drop function if exists fn_set_pioneer_info_embedding(uuid, vector);
+drop function if exists fn_update_pioneer_info_embedding(uuid);
+drop function if exists fn_trg_protect_snapshot_embedding();
+drop function if exists fn_trg_snapshot_written();
+drop function if exists fn_trg_thread_skillset_embed_changed();
+drop function if exists fn_reset_pioneer_snapshot_embedding(uuid);
+drop function if exists fn_update_user_context_embedding(uuid);
+drop function if exists fn_trg_user_context_changed();
+drop function if exists fn_build_user_context_payload_old(uuid);
+drop function if exists fn_notify_new_follower();
+drop function if exists fn_notify_new_question();
+drop function if exists fn_notify_question_answered();
+drop function if exists fn_score_on_pioneer_answer();
+
+drop index if exists idx_threads_summary_embedding;
+drop index if exists idx_threads_pending_embedding;
+drop index if exists idx_threads_summary_stale;
+drop index if exists idx_threads_pending_snapshot;
+drop index if exists idx_threads_pending_overview_embedding;
+drop index if exists idx_threads_thread_overview_embedding;
+drop index if exists idx_threads_pioneer_snapshot_embedding;
+drop index if exists idx_threads_pioneer_info_embedding;
+drop index if exists idx_thread_skillsets_embedding;
+drop index if exists idx_thread_skillsets_pending_embed;
+drop index if exists idx_users_context_embedding;
+drop index if exists idx_threads_pending_answer_embed;
+
+analyze threads;
+analyze thread_sections;
+analyze thread_questions;
+analyze users;
+analyze thread_skillsets;
+analyze notifications;
+analyze pioneer_scores;
+
+commit;

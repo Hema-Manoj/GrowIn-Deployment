@@ -1,0 +1,1651 @@
+{
+  "threads": [
+    {
+      "title": "From Tier 3 College to Backend Engineer at Razorpay",
+      "status": "published",
+      "company": "Razorpay",
+      "role": "Backend Engineer",
+      "target_role": "Software Engineer",
+      "domain": "software_engineering",
+      "college_tier": "tier3",
+      "timeline_months": 14,
+      "thread_score": 472,
+      "freshness": 0.91,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Aditya Kulkarni",
+        "avatar_url": null
+      },
+      "thread_summary": "A self-driven backend engineer from a regional private college who cracked a fintech product company through consistent DSA practice, backend projects, and open source contributions despite lacking mentorship.",
+      "metadata": {
+        "city": "Nagpur",
+        "state": "Maharashtra",
+        "education": "B.Tech in Computer Science",
+        "graduation_year": 2024,
+        "current_status": "Working Professional",
+        "income_range": "12-18 LPA",
+        "preparation_style": "Self-paced with online communities",
+        "attempts": 2,
+        "work_experience": "0-1 years",
+        "language_preference": "English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I studied in a lesser-known private engineering college in Nagpur where most students prepared only for mass recruiters. During my second year I realized I enjoyed backend systems and problem solving more than frontend work. My family was supportive emotionally but finances were tight, so I could not afford expensive coaching or paid mentorship programs. Most of my learning happened through YouTube, GitHub repositories, and free community Discord servers.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "Initially my only goal was to avoid getting stuck in a low-paying support role, but later I became interested in fintech systems after using payment APIs in a hackathon project. That slowly shifted my focus toward backend engineering in product companies. I specifically targeted Razorpay and similar startups because their engineering blogs made the work feel impactful and technically challenging.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "My preparation lasted around fourteen months in total. In the beginning I spent almost three months rebuilding fundamentals because my college academics had not prepared me well. After that phase I became very consistent with DSA practice and solved problems daily while simultaneously learning Node.js and PostgreSQL. Around the middle of the journey I started building backend-heavy projects and contributing to open source issues. The final few months were mostly focused on mock interviews, resume improvements, and system design basics because I kept failing technical rounds due to communication gaps.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "What helped me the most was consistency instead of intensity. I maintained a realistic routine even during college exams. Open source contributions unexpectedly helped a lot because interviewers asked detailed questions from those pull requests. I also wrote technical notes publicly on LinkedIn which slowly improved my confidence while explaining backend concepts.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "For a long time I copied preparation roadmaps blindly from influencers and wasted energy trying to learn too many technologies together. I also ignored communication skills because I assumed coding alone would be enough. That mistake cost me at least three interview opportunities where I cleared coding rounds but struggled while explaining decisions.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "I underestimated debugging and production thinking. Most students know how to build projects locally, but very few understand deployment issues, API failures, logging, or scalability concerns. I discovered this very late during backend interviews.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone from a similar college background is starting today, I would tell them not to compare themselves with IIT students online every day. Build strong fundamentals, focus on one stack deeply, and publicly document your learning journey. Even without mentorship you can stand out if your projects and explanations show depth.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Node.js",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "PostgreSQL",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "System Design",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Docker",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Switching from Mechanical Engineering to Data Science",
+      "status": "published",
+      "company": "Fractal Analytics",
+      "role": "Data Scientist",
+      "target_role": "Machine Learning Engineer",
+      "domain": "data_science",
+      "college_tier": "tier2",
+      "timeline_months": 18,
+      "thread_score": 534,
+      "freshness": 0.88,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Rohit Bansal",
+        "avatar_url": null
+      },
+      "thread_summary": "A mechanical engineering graduate from a state college who transitioned into data science through Kaggle competitions, internships, and disciplined self-study while handling family expectations.",
+      "metadata": {
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "education": "B.Tech in Mechanical Engineering",
+        "graduation_year": 2022,
+        "current_status": "Working Professional",
+        "income_range": "10-15 LPA",
+        "preparation_style": "Project-based learning",
+        "attempts": 3,
+        "work_experience": "1-2 years",
+        "language_preference": "English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I came from a mechanical engineering background in a state engineering college where almost nobody talked about AI or analytics. During the pandemic I started exploring Python because core mechanical placements were extremely poor that year. My parents wanted me to prepare for government exams, but I became interested in machine learning after participating in an online analytics challenge.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "At first my goal was simply to enter a stable tech role, but over time I became deeply interested in predictive modeling and real-world business problems. I chose data science because it combined mathematics, programming, and problem solving in a way that felt more practical to me than traditional coding interviews.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The transition took around eighteen months. The first few months were mostly spent learning Python, statistics, and SQL because I had no coding background. After that I started participating in Kaggle competitions and building small projects around cricket analytics and sales prediction. In the later phase I focused heavily on case studies, internships, and storytelling because interviews required more business understanding than I initially expected.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Building public projects helped more than certificates. Recruiters rarely cared about my online course completions, but they paid attention when I explained how I cleaned messy datasets or handled feature engineering decisions. Peer learning communities on LinkedIn also helped me stay accountable.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I wasted too much time trying to learn deep learning very early because it looked exciting online. In reality I lacked strong statistics fundamentals. I also underestimated SQL interviews and got rejected in one analytics company because of poor query optimization skills.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "Most people underestimate communication in data science. Technical accuracy matters, but companies also expect you to explain insights to non-technical stakeholders. I realized this only after struggling in multiple business discussion rounds.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If you are transitioning from a non-CS branch, do not get intimidated by people with stronger coding backgrounds. Focus on projects connected to real problems, improve your SQL deeply, and learn to explain your thought process clearly instead of memorizing buzzwords.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Python",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Machine Learning",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "SQL",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Data Visualization",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Cybersecurity Journey from Small Town Bihar",
+      "status": "published",
+      "company": "Tata Consultancy Services",
+      "role": "Security Analyst",
+      "target_role": "Cybersecurity Engineer",
+      "domain": "cybersecurity",
+      "college_tier": "tier3",
+      "timeline_months": 16,
+      "thread_score": 401,
+      "freshness": 0.84,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Shivam Raj",
+        "avatar_url": null
+      },
+      "thread_summary": "A self-taught cybersecurity enthusiast from Bihar who built practical skills through CTFs and bug bounty learning despite poor internet access and limited exposure.",
+      "metadata": {
+        "city": "Gaya",
+        "state": "Bihar",
+        "education": "BCA",
+        "graduation_year": 2023,
+        "current_status": "Working Professional",
+        "income_range": "6-10 LPA",
+        "preparation_style": "Hands-on labs and CTFs",
+        "attempts": 2,
+        "work_experience": "0-1 years",
+        "language_preference": "Hindi-English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I grew up in a small town in Bihar where cybersecurity was not even considered a career option by most people. I discovered ethical hacking through YouTube videos during school. Internet connectivity at home was unreliable, so I often downloaded tutorials using mobile data late at night. Since my college curriculum was outdated, almost all practical learning happened through free labs and online communities.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "My initial goal was simply to enter the IT industry through any technical role, but after participating in a beginner CTF event I became obsessed with security concepts. I specifically wanted blue-team security work because I enjoyed investigating logs and vulnerabilities more than pure exploit development.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The preparation phase lasted close to sixteen months. In the early phase I focused on networking basics, Linux, and web security fundamentals because I lacked strong computer science basics. Later I started practicing on TryHackMe and Hack The Box consistently. Around the final stage I concentrated more on resume projects, SIEM tools, and interview preparation after realizing companies valued practical understanding over theoretical terminology.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Hands-on practice helped much more than watching endless tutorials. Writing detailed notes after every lab improved retention significantly. Participating in beginner CTF competitions also improved my confidence because I finally felt I could solve real security problems independently.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I wasted months trying to learn advanced exploit development too early because social media made it look glamorous. In reality I lacked networking fundamentals and basic Linux comfort. I also ignored documentation habits initially, which slowed down my revision process later.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "One thing I underestimated was report writing and communication. Security professionals spend a lot of time documenting findings clearly, but most beginners focus only on tools and commands.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "Do not chase advanced hacking content immediately. Build strong networking and Linux fundamentals first, practice consistently in labs, and stay curious. Even if your college environment lacks exposure, cybersecurity communities online are extremely supportive if you participate actively.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Linux",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Network Security",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "SIEM",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Python",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "DevOps Transition After Three Years in Support Role",
+      "status": "published",
+      "company": "Infosys",
+      "role": "DevOps Engineer",
+      "target_role": "Cloud Engineer",
+      "domain": "devops",
+      "college_tier": "tier2",
+      "timeline_months": 12,
+      "thread_score": 438,
+      "freshness": 0.86,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Naveen Joseph",
+        "avatar_url": null
+      },
+      "thread_summary": "An IT support engineer who transitioned into DevOps by learning cloud infrastructure, automation, and CI/CD while balancing night shifts.",
+      "metadata": {
+        "city": "Kochi",
+        "state": "Kerala",
+        "education": "B.Tech in Information Technology",
+        "graduation_year": 2019,
+        "current_status": "Working Professional",
+        "income_range": "10-15 LPA",
+        "preparation_style": "Weekend deep work sessions",
+        "attempts": 1,
+        "work_experience": "3-5 years",
+        "language_preference": "English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I spent almost three years in an IT support project handling repetitive tasks and night shifts. Although the job gave financial stability, I felt my learning had stopped completely. Since I already had responsibilities at home, quitting my job was never an option. That forced me to learn DevOps while managing exhausting schedules.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "I wanted a role where I could work closer to engineering systems instead of only support tickets. DevOps attracted me because it combined automation, infrastructure, and practical problem solving. I also noticed cloud-related roles had stronger long-term growth opportunities.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The transition happened over roughly one year. In the beginning I focused heavily on Linux, scripting, and networking because my basics were weak despite industry experience. After that I built small CI/CD pipelines and learned Docker and Kubernetes through hands-on mini projects. The final phase was mostly cloud-focused where I prepared for AWS certifications and attended interviews aggressively.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Building projects in a cloud free-tier environment helped the most because interviews became easier when I could explain actual deployment mistakes I had faced. Consistent weekend study sessions were more sustainable than trying to study daily after night shifts.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I initially spent too much time memorizing certification material without practical implementation. That made me feel productive but did not improve interview performance. I also underestimated networking fundamentals which later became a bottleneck during troubleshooting discussions.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "Many beginners think DevOps is only about tools, but understanding systems thinking and debugging under pressure is far more important. I realized this only after facing real deployment failures in projects.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If you are already working in IT support, do not assume you are stuck forever. Start with Linux and scripting, build small automation projects, and gradually move toward cloud and CI/CD. Practical exposure matters much more than collecting certificates.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "AWS",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Docker",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Kubernetes",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "CI/CD",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "From Freelance Video Editor to Creative Director",
+      "status": "published",
+      "company": "Pocket Aces",
+      "role": "Creative Video Producer",
+      "target_role": "Creative Director",
+      "domain": "video_editing",
+      "college_tier": "tier3",
+      "timeline_months": 24,
+      "thread_score": 392,
+      "freshness": 0.8,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Amaan Khan",
+        "avatar_url": null
+      },
+      "thread_summary": "A self-taught video editor from Lucknow who built a creative career through freelance gigs, YouTube networking, and storytelling skills.",
+      "metadata": {
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "education": "BA Journalism",
+        "graduation_year": 2021,
+        "current_status": "Freelancer turned full-time creator",
+        "income_range": "8-12 LPA",
+        "preparation_style": "Project-heavy experimentation",
+        "attempts": 1,
+        "work_experience": "2-4 years",
+        "language_preference": "Hindi-English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I never planned to enter the media industry seriously. During college I edited small gaming montages for friends just for fun. Over time I realized I enjoyed storytelling and pacing more than academics. Since my family expected a stable government job, convincing them that editing could become a career took a long time.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "My first goal was simply to earn enough from freelancing so I would not need to depend financially on my parents. Later I became interested in larger creative production roles because I wanted involvement in ideation and storytelling instead of only editing timelines.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The journey lasted almost two years. In the initial phase I learned editing software through YouTube and practiced by recreating cinematic edits from creators I admired. After that I started taking small freelance gigs through Instagram and Discord communities. During the final phase I focused heavily on storytelling, scripting, and brand collaborations because I realized editing alone would limit growth.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Posting consistently online helped more than traditional resumes. Most opportunities came through referrals after people saw my editing style on social media. Watching breakdowns of movie scenes also improved my pacing and storytelling instincts significantly.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I spent too much time trying to copy trending editing styles instead of developing my own identity. I also underpriced my work badly during the early freelance phase because I lacked confidence while negotiating with clients.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "Most beginners underestimate communication and client management in creative careers. Technical editing skill matters, but professionalism and reliability decide whether clients return.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "Build a public portfolio early and do not wait until you feel perfect. Creative careers reward visibility and consistency. Even small freelance projects teach valuable lessons if you treat them seriously.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Adobe Premiere Pro",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "After Effects",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Storytelling",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Color Grading",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "From Pharmacy Graduate to Data Analyst at Zomato",
+      "status": "published",
+      "company": "Zomato",
+      "role": "Data Analyst",
+      "target_role": "Senior Data Analyst",
+      "domain": "Data Science",
+      "college_tier": "tier3",
+      "timeline_months": 16,
+      "thread_score": 392,
+      "freshness": 0.91,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Sakshi Jain",
+        "avatar_url": null
+      },
+      "thread_summary": "Sakshi transitioned from a pharmacy background into analytics after discovering an interest in Excel and business insights during an internship.",
+      "metadata": {
+        "city": "Indore",
+        "state": "Madhya Pradesh",
+        "education": "B.Pharm",
+        "graduation_year": 2022,
+        "current_status": "Working Professional",
+        "income_range": "8-12 LPA",
+        "preparation_style": "Self-learning with projects",
+        "attempts": 2,
+        "work_experience": "Healthcare internship",
+        "language_preference": "English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I never planned to enter analytics originally. During my pharmacy internship I noticed I enjoyed working with reports and patterns more than clinical work itself. I came from a fairly conservative family where changing careers after graduation was considered risky, so convincing my parents took time. Since I did not have coding exposure earlier, I had to start from basic spreadsheets and statistics.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "I wanted a career where I could combine business understanding with problem solving. Analytics felt practical and dynamic compared to the repetitive work I experienced during my healthcare internship.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The first few months were focused on Excel, SQL, and understanding basic statistics because I was completely new to the field. Later I started building dashboards and small business case studies using public datasets. Around the final phase I focused heavily on interview preparation, storytelling, and portfolio refinement because I realized companies cared a lot about communication clarity.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Working on real datasets helped much more than theory. Every time I analyzed food delivery trends or customer behavior using publicly available data, I understood concepts better. Posting these projects online slowly built credibility and helped me get recruiter calls.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "Initially I spent too much time trying to learn advanced machine learning before even becoming comfortable with SQL and analytics fundamentals. That confusion slowed down my progress because I was jumping between topics without depth.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "I underestimated business communication. Most aspiring analysts focus only on tools, but interviews often revolve around explaining insights clearly to non-technical stakeholders.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone is transitioning from a non-tech field into analytics, I would suggest focusing on practical projects early instead of trying to complete every online course available.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "SQL",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Power BI",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Python",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Freelance Video Editor to Creative Lead",
+      "status": "published",
+      "company": "Pocket FM",
+      "role": "Creative Lead",
+      "target_role": "Creative Director",
+      "domain": "Video Editing",
+      "college_tier": "tier3",
+      "timeline_months": 24,
+      "thread_score": 344,
+      "freshness": 0.88,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Aditya Rao",
+        "avatar_url": null
+      },
+      "thread_summary": "Aditya built a creative career through freelance editing gigs, content creators, and storytelling-focused projects before entering a startup full time.",
+      "metadata": {
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "education": "B.Com",
+        "graduation_year": 2020,
+        "current_status": "Working Professional",
+        "income_range": "15-20 LPA",
+        "preparation_style": "Project-based learning",
+        "attempts": 1,
+        "work_experience": "Freelance creator economy work",
+        "language_preference": "English + Telugu"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I started editing videos casually during college because I enjoyed storytelling and YouTube culture. At first it was just meme edits and gaming montages for friends, but eventually small creators started paying me. My family initially considered it unstable because nobody around us treated creative work as a serious profession.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "I wanted creative independence more than a conventional office job. Over time I became more interested in narrative-driven content and long-form storytelling rather than just quick edits for social media.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The early phase was mostly experimentation and learning software through client work itself. After around a year I started getting repeat clients and better referrals. During the later phase I intentionally built cinematic portfolio projects because I wanted to move into larger creative teams and startups.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Consistency on social media unexpectedly helped me. Posting breakdowns of edits and behind-the-scenes workflows brought opportunities from creators and startups. Client communication also became one of my strongest advantages over time.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I undercharged heavily in the beginning because I was scared of losing clients. That created burnout because I was working long hours without sustainable income.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "I discovered late that networking matters massively in creative industries. Talent is important, but visibility and relationships often decide who gets opportunities first.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone wants to enter creative work today, I would tell them to build public proof of work consistently instead of waiting until everything feels perfect.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Adobe Premiere Pro",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "After Effects",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Storyboarding",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Government School Student to MBBS Doctor",
+      "status": "published",
+      "company": null,
+      "role": "Junior Resident Doctor",
+      "target_role": "Cardiologist",
+      "domain": "Medicine",
+      "college_tier": "tier2",
+      "timeline_months": 30,
+      "thread_score": 642,
+      "freshness": 0.86,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Mohit Yadav",
+        "avatar_url": null
+      },
+      "thread_summary": "Mohit prepared for NEET from a government-school background while balancing financial limitations and family expectations.",
+      "metadata": {
+        "city": "Kanpur",
+        "state": "Uttar Pradesh",
+        "education": "MBBS",
+        "graduation_year": 2024,
+        "current_status": "Medical Resident",
+        "income_range": "Government Stipend",
+        "preparation_style": "Coaching plus self-study",
+        "attempts": 2,
+        "work_experience": "Medical internship",
+        "language_preference": "Hindi"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I studied in a Hindi-medium government school where very few students even considered medicine as a realistic option. My parents were supportive emotionally but financially things were difficult, so coaching expenses were always stressful. During preparation years I often traveled long distances daily for classes and self-study.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "I wanted to become a doctor mainly because healthcare facilities in my hometown were extremely limited. Growing up, I saw people travel hours for treatment and that deeply influenced me.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "My preparation lasted almost two and a half years. Initially I struggled with NCERT retention and speed. During the middle phase I became more disciplined with revision cycles and mock tests. After failing my first attempt narrowly, I took a drop year and focused much more on consistency instead of studying randomly for long hours.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Repeated revision and solving mock papers under time pressure made the biggest difference. I also stopped comparing my schedule with toppers online and focused more on realistic daily targets.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I wasted months collecting too many coaching materials because I thought more books meant better preparation. Eventually I realized revision mattered more than quantity.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "Mental exhaustion is something many aspirants underestimate. Long preparation periods create emotional fatigue that affects performance more than people realize.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone from a government-school background is preparing for NEET today, I would tell them not to feel inferior about their starting point. Strong fundamentals and disciplined revision can compensate for many disadvantages.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Clinical Diagnosis",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Patient Communication",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Emergency Care",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "From Small Town Bihar to Backend Engineer at Razorpay",
+      "status": "published",
+      "company": "Razorpay",
+      "role": "Backend Engineer",
+      "target_role": "Senior Backend Engineer",
+      "domain": "Software Engineering",
+      "college_tier": "tier2",
+      "timeline_months": 14,
+      "thread_score": 412,
+      "freshness": 0.93,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Aman Kumar",
+        "avatar_url": null
+      },
+      "thread_summary": "Aman transitioned from a Hindi-medium schooling background in Bihar to becoming a backend engineer through self-study, open-source contributions, and consistent DSA preparation despite financial and mentorship limitations.",
+      "metadata": {
+        "city": "Patna",
+        "state": "Bihar",
+        "education": "B.Tech CSE from NIT Patna",
+        "graduation_year": 2023,
+        "current_status": "Working Professional",
+        "income_range": "12-18 LPA",
+        "preparation_style": "Self-paced with peer groups",
+        "attempts": 2,
+        "work_experience": "1 year internship + full-time",
+        "language_preference": "Hindi + English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I grew up in a middle-class family near Patna and most of my schooling happened in Hindi medium. During first year of college I honestly felt intimidated because many classmates already knew coding and competitive programming. Internet access at home was unstable and I mostly depended on hostel WiFi to download tutorials. Financially things were manageable but there was pressure to get placed early because my father was nearing retirement.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "Initially I just wanted a stable software job, but during internships I became more interested in backend systems and scalable architecture. Product companies looked more exciting compared to traditional service roles because the learning curve seemed much steeper and engineers had more ownership.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "My serious preparation lasted around fourteen months. In the beginning I focused mainly on programming basics and DSA because my fundamentals were weak. After a few months I started solving problems daily and slowly became comfortable with contests. Around the middle phase I shifted attention toward backend projects, APIs, and databases because I realized interviews were becoming more practical. The final phase was mostly mock interviews, system design basics, and improving communication during technical rounds.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Consistency mattered more than intensity for me. I was not someone who could study fifteen hours a day, but solving problems regularly and building projects every week made a huge difference. Participating in small developer communities on Discord also helped because I finally had people to discuss mistakes with instead of preparing completely alone.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "At one point I kept blindly following interview sheets from social media without understanding concepts deeply. That wasted almost two months because I was memorizing patterns instead of learning how to think through problems. I also ignored communication skills initially and that hurt me during internship interviews.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "The biggest thing I underestimated was understanding real-world backend architecture. Most students think only DSA matters, but once interviews become advanced, companies expect clarity about scaling, databases, caching, and tradeoffs. I discovered this quite late during my placement season.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone from a similar background starts today, I would tell them not to compare themselves with people who already had years of exposure. Focus on building consistency first. Also do not wait until placements to start projects because practical understanding grows slowly over time.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Node.js",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "PostgreSQL",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Redis",
+          "proficiency": "intermediate",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Switching from Mechanical Engineering to UI/UX Design",
+      "status": "published",
+      "company": "Swiggy",
+      "role": "Product Designer",
+      "target_role": "Senior Product Designer",
+      "domain": "UI/UX Design",
+      "college_tier": "tier3",
+      "timeline_months": 18,
+      "thread_score": 368,
+      "freshness": 0.89,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Ritika Sharma",
+        "avatar_url": null
+      },
+      "thread_summary": "Ritika moved from a mechanical engineering background into product design after discovering visual storytelling and user research during the pandemic.",
+      "metadata": {
+        "city": "Jaipur",
+        "state": "Rajasthan",
+        "education": "B.Tech Mechanical Engineering",
+        "graduation_year": 2021,
+        "current_status": "Working Professional",
+        "income_range": "10-15 LPA",
+        "preparation_style": "Portfolio-driven learning",
+        "attempts": 1,
+        "work_experience": "6 months support role before transition",
+        "language_preference": "English"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I studied mechanical engineering in a private college where placements were mostly focused on manufacturing companies. During the lockdown period I started exploring design content online because I enjoyed visual storytelling and interfaces more than core engineering subjects. Nobody around me really understood product design as a career so most of my decisions came from online communities and YouTube creators.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "I wanted a role where creativity and problem solving existed together. Product design felt interesting because it was not only about making screens look good but also about understanding user behavior and business problems.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The first few months were mostly confusing because I was consuming too many resources without direction. Later I focused on learning Figma properly and started redesigning apps for practice. Around the middle phase I worked on volunteer projects for small startups and NGOs which gave me real portfolio material. In the final phase I spent most of my time improving case studies, storytelling, and mock interviews.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Actually building projects worked far better than endlessly watching tutorials. Every time I redesigned something and explained my decisions publicly on LinkedIn, I got useful feedback and eventually recruiter attention. Networking with designers on Twitter also unexpectedly helped me get referrals.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I wasted time trying to make perfect portfolio screens without understanding UX thinking deeply. My early portfolio looked visually polished but interviewers quickly noticed weak research and weak reasoning behind decisions.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "I underestimated communication and storytelling. Design interviews are not just about screens. Recruiters want to understand how you think, collaborate, and defend tradeoffs under constraints.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone is switching careers into design, I would strongly suggest doing real projects early instead of waiting until you feel ready. Also avoid copying trendy portfolios because interviewers can identify template work very quickly.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Figma",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "User Research",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Wireframing",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    {
+      "title": "Preparing for UPSC While Managing Family Responsibilities",
+      "status": "published",
+      "company": null,
+      "role": "IAS Officer",
+      "target_role": "Civil Services Leadership",
+      "domain": "UPSC",
+      "college_tier": "tier2",
+      "timeline_months": 36,
+      "thread_score": 588,
+      "freshness": 0.87,
+      "summary_stale": false,
+      "is_visible": true,
+      "pioneer": {
+        "name": "Neha Verma",
+        "avatar_url": null
+      },
+      "thread_summary": "Neha balanced UPSC preparation with family responsibilities and financial pressure before clearing the examination in her third attempt.",
+      "metadata": {
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "education": "BA Political Science",
+        "graduation_year": 2019,
+        "current_status": "Government Officer",
+        "income_range": "Government Pay Scale",
+        "preparation_style": "Structured self-study",
+        "attempts": 3,
+        "work_experience": "Private tuition teaching",
+        "language_preference": "Hindi"
+      },
+      "sections": [
+        {
+          "section_type": "background",
+          "content": "I come from a family where government jobs were always considered the safest path. After graduation I stayed in Lucknow and prepared from home because moving to Delhi for coaching was financially difficult. I was also helping my younger brother with studies and taking tuition classes in the evenings to support household expenses.",
+          "order_index": 0,
+          "is_embedded": false
+        },
+        {
+          "section_type": "goal",
+          "content": "Civil services attracted me because I genuinely wanted a role where policy decisions could directly affect people’s lives. At the same time, I also wanted long-term financial stability for my family.",
+          "order_index": 1,
+          "is_embedded": false
+        },
+        {
+          "section_type": "timeline",
+          "content": "The first year was mostly about understanding the syllabus and building discipline because the preparation itself felt overwhelming initially. During the second phase I became more serious about answer writing and current affairs analysis. After failing my second attempt, I completely changed my preparation style and focused more on revision, mock tests, and mental consistency instead of collecting endless study materials.",
+          "order_index": 2,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_worked",
+          "content": "Revision changed everything for me. Earlier I kept studying new content but retained very little. Once I started limiting resources and revising repeatedly, my confidence improved significantly. Writing answers daily also slowly improved speed and clarity.",
+          "order_index": 3,
+          "is_embedded": false
+        },
+        {
+          "section_type": "what_failed",
+          "content": "I spent too much time comparing my preparation with toppers online. That created anxiety and made me constantly switch resources. Looking back, it delayed my progress more than I realized at the time.",
+          "order_index": 4,
+          "is_embedded": false
+        },
+        {
+          "section_type": "gap",
+          "content": "I underestimated emotional burnout. Most aspirants prepare academically but ignore the psychological side of long-term preparation. Handling repeated uncertainty became harder than studying itself.",
+          "order_index": 5,
+          "is_embedded": false
+        },
+        {
+          "section_type": "advice",
+          "content": "If someone from a financially constrained background is preparing today, I would tell them not to feel insecure about studying from home. Consistency, revision, and answer writing matter much more than expensive coaching institutes.",
+          "order_index": 6,
+          "is_embedded": false
+        }
+      ],
+      "skillsets": [
+        {
+          "name": "Public Policy",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Answer Writing",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        },
+        {
+          "name": "Current Affairs Analysis",
+          "proficiency": "advanced",
+          "source": "self_declared",
+          "is_embedded": false
+        }
+      ]
+    },
+    [
+   {
+    "title": "From Tamil Medium School to Frontend Engineer at Zoho",
+    "status": "published",
+    "company": "Zoho",
+    "role": "Frontend Engineer",
+    "target_role": "Senior Frontend Engineer",
+    "domain": "software_engineering",
+    "college_tier": "tier3",
+    "timeline_months": 15,
+    "thread_score": 418,
+    "freshness": 0.92,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Karthik Subramanian",
+      "avatar_url": null
+    },
+    "thread_summary": "A Tamil-medium student from Coimbatore who became a frontend engineer through self-learning, open-source projects, and persistence despite weak English communication initially.",
+    "metadata": {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "education": "B.E Computer Science",
+      "graduation_year": 2023,
+      "current_status": "Working Professional",
+      "income_range": "8-12 LPA",
+      "preparation_style": "Self-learning with peer groups",
+      "attempts": 2,
+      "work_experience": "Internship + full-time",
+      "language_preference": "Tamil + English"
+   },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I studied in a Tamil-medium government school until class ten and later joined a regional engineering college near Coimbatore. During first year I struggled heavily with communication because most technical resources and discussions happened in English. Many classmates already had coding exposure while I was still trying to understand basic programming concepts. I spent most evenings watching YouTube tutorials repeatedly and translating difficult concepts into Tamil notes for myself.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "Initially I only wanted a stable software job because my family had financial responsibilities and education loans. Later I became interested in frontend engineering after building small UI projects and seeing how design and coding came together.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "My preparation lasted around fifteen months. In the beginning I focused mostly on JavaScript fundamentals and basic DSA because my foundations were weak. Around the middle phase I started building React projects and contributing to open-source frontend repositories. During the final phase I practiced mock interviews, improved communication skills, and rebuilt my portfolio several times.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Actually building projects helped much more than endlessly watching tutorials. Posting my work on LinkedIn also unexpectedly improved confidence because recruiters and developers started giving feedback on my projects.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "For months I tried to learn too many frameworks together because social media made me feel behind. That confusion slowed my progress significantly and I had to restart my learning path with more focus.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "I underestimated accessibility and frontend performance optimization. Most beginners only focus on visuals, but product companies expect deeper understanding of user experience and rendering performance.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Students from regional language backgrounds should not feel insecure while entering tech. Communication improves gradually with exposure. Focus on projects, consistency, and understanding concepts deeply instead of comparing yourself daily with others online.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "React",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "JavaScript",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "TypeScript",
+        "proficiency": "intermediate",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  },
+  {
+    "title": "Kerala Startup Intern to DevOps Engineer at Freshworks",
+    "status": "published",
+    "company": "Freshworks",
+    "role": "DevOps Engineer",
+    "target_role": "Cloud Architect",
+    "domain": "devops",
+    "college_tier": "tier2",
+    "timeline_months": 13,
+    "thread_score": 456,
+    "freshness": 0.9,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Arjun Mathew",
+      "avatar_url": null
+    },
+    "thread_summary": "An engineering graduate from Kerala who transitioned from unpaid startup internships into DevOps through practical cloud projects and automation experience.",
+    "metadata": {
+      "city": "Kochi",
+      "state": "Kerala",
+      "education": "B.Tech Information Technology",
+      "graduation_year": 2022,
+      "current_status": "Working Professional",
+      "income_range": "12-18 LPA",
+      "preparation_style": "Hands-on cloud projects",
+      "attempts": 1,
+      "work_experience": "Startup internship experience",
+      "language_preference": "Malayalam + English"
+    },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I started my career through small startup internships in Kochi where the pay was either extremely low or sometimes nonexistent. Even though the work pressure was high, I got exposure to deployment pipelines and infrastructure problems very early. Most of my college classmates focused only on placements, but I became interested in automation and cloud systems after seeing how engineering teams handled production issues.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "I wanted a role where I could work on systems that directly impacted engineering efficiency and scalability. DevOps felt exciting because it involved debugging, infrastructure, and automation together.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "The first phase of my journey focused on Linux, networking, and scripting fundamentals because I lacked depth in system concepts. Later I built CI/CD pipelines, containerized applications, and experimented with Kubernetes clusters using cloud free tiers. During the final phase I concentrated heavily on AWS certifications, troubleshooting scenarios, and interview preparation.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Practical troubleshooting helped more than certifications alone. Every deployment failure taught me something valuable and gave me stronger stories to discuss during interviews.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "Initially I memorized cloud services without understanding when to use them practically. That approach made interviews difficult because I could not explain architectural decisions clearly.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "Many people underestimate communication in DevOps roles. Engineers are constantly coordinating with developers, QA teams, and product managers during incidents.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Do not wait for expensive cloud labs or certifications before starting. Use free-tier projects, break things intentionally, and learn debugging deeply because that practical confidence matters far more in real engineering teams.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "AWS",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Docker",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  },
+  {
+    "title": "Telugu Medium Student to Data Engineer at Amazon",
+    "status": "published",
+    "company": "Amazon",
+    "role": "Data Engineer",
+    "target_role": "Senior Data Engineer",
+    "domain": "data_science",
+    "college_tier": "tier2",
+    "timeline_months": 17,
+    "thread_score": 522,
+    "freshness": 0.94,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Sai Teja Reddy",
+      "avatar_url": null
+    },
+    "thread_summary": "A Telugu-medium student who transitioned from weak coding fundamentals into data engineering through disciplined SQL practice and backend data projects.",
+    "metadata": {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "education": "B.Tech Information Technology",
+      "graduation_year": 2024,
+      "current_status": "Working Professional",
+      "income_range": "18-24 LPA",
+      "preparation_style": "Structured self-study",
+      "attempts": 2,
+      "work_experience": "Internship + full-time",
+      "language_preference": "Telugu + English"
+    },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I came from a Telugu-medium schooling background and initially struggled a lot with technical communication during engineering. My college environment was heavily placement-focused toward service companies, but I became interested in large-scale data systems after working on a college analytics project.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "I wanted to work on systems involving massive datasets because backend data pipelines felt more interesting to me than frontend application development.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "The first few months were mostly focused on SQL, Python, and database fundamentals because my basics were weak. Later I built ETL projects and learned distributed systems concepts slowly through blogs and open-source repositories. During the final phase I practiced interview questions heavily and improved communication by participating in mock discussions with friends.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Deep SQL practice made a massive difference. I solved database questions daily and slowly became comfortable optimizing queries and explaining tradeoffs during interviews.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "I initially ignored system design concepts because I assumed only software engineers needed them. That mistake became obvious during advanced interview rounds.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "Most beginners underestimate data quality issues. Real-world datasets are messy and pipeline failures happen constantly, which is rarely discussed in beginner tutorials.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Focus deeply on SQL and database thinking before jumping into advanced tools. Strong fundamentals make every other technology easier to learn later.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "SQL",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Apache Spark",
+        "proficiency": "intermediate",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  },
+  {
+    "title": "Cybersecurity Engineer from Rural Tamil Nadu",
+    "status": "published",
+    "company": "Accenture",
+    "role": "Cybersecurity Engineer",
+    "target_role": "Security Architect",
+    "domain": "cybersecurity",
+    "college_tier": "tier3",
+    "timeline_months": 18,
+    "thread_score": 437,
+    "freshness": 0.89,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Pradeep Kumar",
+      "avatar_url": null
+    },
+    "thread_summary": "A cybersecurity enthusiast from rural Tamil Nadu who built security skills through CTFs and practical labs despite outdated college infrastructure.",
+    "metadata": {
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "education": "B.Sc Computer Science",
+      "graduation_year": 2023,
+      "current_status": "Working Professional",
+      "income_range": "6-10 LPA",
+      "preparation_style": "CTFs and lab practice",
+      "attempts": 2,
+      "work_experience": "Entry-level",
+      "language_preference": "Tamil + English"
+    },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I studied in a rural college where cybersecurity was barely discussed seriously. Most labs had outdated systems and internet connectivity issues were common. I discovered ethical hacking through YouTube and slowly became interested in security concepts while experimenting with beginner Linux environments.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "I wanted to work in a field that constantly evolved and rewarded curiosity. Cybersecurity felt exciting because every day involved learning new attack patterns and defense mechanisms.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "The beginning phase focused heavily on Linux, networking, and web fundamentals because my basics were weak. Later I started participating in beginner CTF competitions and security labs consistently. During the final stage I concentrated on SIEM tools, incident response concepts, and interview preparation.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Actually practicing in labs taught me much more than consuming theory endlessly. Writing detailed notes after every challenge also improved retention significantly.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "I spent too much time watching advanced hacking content early without understanding networking fundamentals properly. That made learning unnecessarily confusing.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "Most people ignore documentation and report writing skills in cybersecurity. Companies expect clear communication during incidents and audits.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Do not get distracted by flashy hacking content online. Build strong Linux and networking fundamentals first because those basics make advanced concepts much easier later.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "Linux",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Network Security",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "SIEM",
+        "proficiency": "intermediate",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  },
+  {
+    "title": "Full Stack Developer from Kerala to Startup Engineer",
+    "status": "published",
+    "company": "CRED",
+    "role": "Full Stack Engineer",
+    "target_role": "Engineering Lead",
+    "domain": "software_engineering",
+    "college_tier": "tier2",
+    "timeline_months": 20,
+    "thread_score": 563,
+    "freshness": 0.95,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Rahul Nair",
+      "avatar_url": null
+    },
+    "thread_summary": "Rahul transitioned from freelance web development in Kerala into a full-time startup engineering role through strong projects and startup internships.",
+    "metadata": {
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "education": "B.Tech Computer Science",
+      "graduation_year": 2022,
+      "current_status": "Working Professional",
+      "income_range": "20-28 LPA",
+      "preparation_style": "Project-first learning",
+      "attempts": 1,
+      "work_experience": "Freelance + startup internships",
+      "language_preference": "Malayalam + English"
+    },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I started building websites during college mainly to earn some side income through freelance projects. Over time I realized I enjoyed solving product problems and building end-to-end applications much more than academic coursework. My college placements were average, so I depended heavily on freelance work and startup internships for learning.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "I wanted to work in fast-moving startup environments where engineers had ownership across frontend, backend, and deployment instead of being restricted to one small responsibility.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "The first phase focused on JavaScript fundamentals and React because most freelance projects required frontend work. Later I started learning backend systems, APIs, databases, and deployment because I wanted to become a complete full stack engineer. During the final phase I focused heavily on scalable applications, startup internships, and mock interviews.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Freelancing gave me practical exposure much earlier than most students around me. Handling real clients improved communication skills and taught me how to ship projects under deadlines.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "I underestimated backend architecture initially and focused too heavily on UI polish. That weakness became obvious during advanced startup interviews.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "Most beginners ignore debugging and deployment reliability. Building locally is easy, but production systems fail in unpredictable ways.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Start building publicly as early as possible. Real projects and users teach lessons that tutorials never can. Even small freelance opportunities can become stepping stones into larger engineering roles.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "React",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "MongoDB",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  },
+  {
+    "title": "Telangana Student to AI Engineer at Microsoft",
+    "status": "published",
+    "company": "Microsoft",
+    "role": "AI Engineer",
+    "target_role": "Machine Learning Architect",
+    "domain": "artificial_intelligence",
+    "college_tier": "tier1",
+    "timeline_months": 22,
+    "thread_score": 702,
+    "freshness": 0.97,
+    "summary_stale": false,
+    "is_visible": true,
+    "pioneer": {
+      "name": "Vishnu Vardhan",
+      "avatar_url": null
+    },
+    "thread_summary": "A student from Hyderabad who built strong machine learning foundations through research internships, Kaggle competitions, and open-source AI projects.",
+    "metadata": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "education": "B.Tech CSE from IIIT Hyderabad",
+      "graduation_year": 2024,
+      "current_status": "Working Professional",
+      "income_range": "35-45 LPA",
+      "preparation_style": "Research-oriented learning",
+      "attempts": 1,
+      "work_experience": "Research internships",
+      "language_preference": "Telugu + English"
+    },
+    "sections": [
+      {
+        "section_type": "background",
+        "content": "I became interested in AI during first year after attending a research seminar in college. Unlike many people online, my journey was not only about coding competitions. I spent significant time understanding mathematics, probability, and research papers because I genuinely enjoyed the depth of the field.",
+        "order_index": 0,
+        "is_embedded": false
+      },
+      {
+        "section_type": "goal",
+        "content": "I wanted to work on large-scale AI systems that had practical real-world impact rather than only academic experimentation. Product-focused AI engineering attracted me because it combined research and deployment together.",
+        "order_index": 1,
+        "is_embedded": false
+      },
+      {
+        "section_type": "timeline",
+        "content": "The first phase focused heavily on Python, statistics, and machine learning fundamentals. Later I became involved in research internships and Kaggle competitions where I learned experimentation discipline and model evaluation deeply. During the final phase I focused on MLOps, scalable inference systems, and advanced interview preparation.",
+        "order_index": 2,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_worked",
+        "content": "Actually implementing research papers helped far more than passively reading them. Open-source contributions and collaborative research projects also improved my engineering maturity significantly.",
+        "order_index": 3,
+        "is_embedded": false
+      },
+      {
+        "section_type": "what_failed",
+        "content": "Initially I tried to consume too many AI papers quickly without implementing anything practically. That created shallow understanding and poor retention.",
+        "order_index": 4,
+        "is_embedded": false
+      },
+      {
+        "section_type": "gap",
+        "content": "Many students underestimate engineering in AI roles. Training models is only one part of the work. Deployment, scalability, monitoring, and data quality matter equally in production environments.",
+        "order_index": 5,
+        "is_embedded": false
+      },
+      {
+        "section_type": "advice",
+        "content": "Do not chase AI hype blindly. Build strong fundamentals in mathematics and programming first, then gradually move toward research papers and advanced systems. Depth matters far more than constantly switching between trending topics.",
+        "order_index": 6,
+        "is_embedded": false
+      }
+    ],
+    "skillsets": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "Machine Learning",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "advanced",
+        "source": "self_declared",
+        "is_embedded": false
+      }
+    ]
+  }
+]
+  ]
+}

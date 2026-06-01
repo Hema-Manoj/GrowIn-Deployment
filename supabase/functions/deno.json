@@ -1,0 +1,10 @@
+{
+  "$schema": "./deno.schema.json",
+  "imports": {
+    "std/": "https://deno.land/std@0.208.0/"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window"],
+    "target": "ES2020"
+  }
+}

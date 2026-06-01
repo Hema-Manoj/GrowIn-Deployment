@@ -1,0 +1,17 @@
+[functions.embed_thread_questions]
+verify_jwt = true
+
+[functions.embed_thread_sections]
+verify_jwt = true
+
+[functions.generate_thread_preview]
+verify_jwt = true
+
+[functions.embed_user_context]
+verify_jwt = true
+
+[functions.gap_consensus]
+verify_jwt = true
+
+[functions.ai_answer]
+verify_jwt = true
